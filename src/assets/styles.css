@@ -1,0 +1,177 @@
+.peliculas-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.movie-card {
+  width: 250px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.movie-card img {
+  width: 100%;
+}
+
+.detalle-pelicula {
+  margin-top: 30px;
+  padding: 20px;
+  border: 2px solid #ddd;
+}
+
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 80vh;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 10px;
+  position: relative;
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+.movie-card button {
+    cursor:pointer;
+}
+
+
+button {
+  background-color: #1f2937;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+
+button:hover {
+  background-color: #374151;
+  transform: scale(1.03);
+}
+
+
+
+.close-btn {
+  background: transparent;
+  color: #111;
+  font-size: 20px;
+  padding: 5px 8px;
+}
+
+.close-btn:hover {
+  background: #f3f4f6;
+  transform: none;
+}
+
+
+
+.btn-fav {
+  background-color: #f59e0b;
+  color: black;
+}
+
+.btn-fav:hover {
+  background-color: #d97706;
+}
+
+
+@media (max-width: 600px) {
+  .movie-card {
+    width: 90%;
+  }
+
+  .modal-content {
+    width: 90%;
+  }
+}
+
+
+/*Contenedor (barra de filtros)*/
+
+.filtros {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+
+
+/*Input de búsqueda*/
+.filtros input {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 250px;
+  outline: none;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.filtros input:focus {
+  border-color: #1f2937;
+  box-shadow: 0 0 0 2px rgba(31, 41, 55, 0.15);
+}
+
+/*Select de género*/
+
+.filtros select {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: 0.2s;
+}
+
+.filtros select:focus {
+  border-color: #1f2937;
+  box-shadow: 0 0 0 2px rgba(31, 41, 55, 0.15);
+}
+
+
+.filtros input:hover,
+.filtros select:hover {
+  border-color: #999;
+}
